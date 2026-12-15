@@ -425,7 +425,7 @@ def build_home():
     rel = ""
     title = "Sunshine Tree & Stump | Tree Service in Miami, FL"
     desc = "Tree removal, trimming and stump grinding in Miami. Insured crews, tidy cleanup and free estimates across Miami-Dade. (Fictional demo site.)"
-    hero_img = img("hero", "Arborist in an orange helmet trimming a tall royal palm tree in a sunny Miami neighborhood", "(max-width:1020px) 90vw, 45vw", lazy=False)
+    hero_img = img("hero", "Arborist in an orange helmet trimming a tall royal palm tree in a sunny Miami neighborhood", "(max-width:640px) 200vw, (max-width:1020px) 90vw, 45vw", lazy=False)
     marquee = "".join(f"<span>{x}</span>" for x in ["Tree Removal", "Tree Trimming", "Stump Grinding", "Palm Care", "Storm Cleanup", "Free Estimates", "Coral Gables", "Miami Beach", "Hialeah", "Homestead"] * 2)
     body = header(rel, "home") + "<main id=\"main\">" + hero("Tree Service in Miami that’s [[done right]]", "Tree removal, trimming and stump grinding for Miami-Dade homes. Done safely, cleaned up completely and quoted free.", hero_img, "Now booking this week across Miami-Dade") + f"""
 <div class="marquee" aria-hidden="true"><div class="marquee-track">{marquee}{marquee}</div></div>
@@ -437,7 +437,7 @@ def build_home():
 
 <section class="sec" style="background:var(--mint)">
 <div class="container split">
-<div class="photo tilt rv">{img("service-trimming", "Arborist shaping a healthy tree canopy", "(max-width:1020px) 90vw, 45vw")}</div>
+<div class="photo tilt rv">{img("service-trimming", "Arborist shaping a healthy tree canopy", "(max-width:640px) 200vw, (max-width:1020px) 90vw, 45vw")}</div>
 <div>
 <span class="eyebrow">Why Sunshine</span>
 <h2 class="rv">The crew that treats your yard like their own</h2>
@@ -501,7 +501,7 @@ def build_service(key, s):
     path = f"services/{key}/"
     trail = [("Services", f"services/{key}/"), (s["name"], path)]
     crumb = crumbs_html(rel, trail)
-    hero_img = img(s["img"], s["alt"], "(max-width:1020px) 90vw, 45vw", lazy=False)
+    hero_img = img(s["img"], s["alt"], "(max-width:640px) 200vw, (max-width:1020px) 90vw, 45vw", lazy=False)
     inc = "".join(f'<li class="rv" style="--d:{n}"><span class="ck">{I["check"]}</span><div><b>{a}</b><span class="d">{b}</span></div></li>' for n, (a, b) in enumerate(s["includes"]))
     when = "".join(f"<li>{x}</li>" for x in s["when"])
     cities = "".join(f'<li><a href="{rel}areas/{k}/">{s["name"]} in {c["name"]} {I["arrow"]}</a></li>' for k, c in CITIES.items())
@@ -542,7 +542,7 @@ def build_city(key, c):
     path = f"areas/{key}/"
     trail = [("Areas We Serve", f"areas/{key}/"), (c["name"], path)]
     crumb = crumbs_html(rel, trail)
-    hero_img = img(c["img"], c["alt"], "(max-width:1020px) 90vw, 45vw", lazy=False)
+    hero_img = img(c["img"], c["alt"], "(max-width:640px) 200vw, (max-width:1020px) 90vw, 45vw", lazy=False)
     paras = "".join(f'<p class="rv">{p}</p>' for p in c["intro"])
     trees = "".join(f"<span>{t}</span>" for t in c["trees"])
     hoods = "".join(f"<span>{t}</span>" for t in c["areas"])
@@ -583,7 +583,7 @@ def build_contact():
     rel = "../"
     path = "contact/"
     crumb = crumbs_html(rel, [("Contact", path)])
-    hero_img = img("hero", "Arborist trimming a palm tree in Miami", "(max-width:1020px) 90vw, 45vw", lazy=False)
+    hero_img = img("hero", "Arborist trimming a palm tree in Miami", "(max-width:640px) 200vw, (max-width:1020px) 90vw, 45vw", lazy=False)
     body = header(rel, "contact") + '<main id="main">' + hero("Get your free tree service [[estimate]]", "Tell us your name, phone and what you need. We’ll call you back to schedule a free on-site estimate.", hero_img, "Quick call-backs, Monday to Saturday", "", crumb) + f"""
 <section class="sec"><div class="container">
 <div class="contact-cards">

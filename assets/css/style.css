@@ -312,3 +312,21 @@ section{position:relative}
   .rv{opacity:1;transform:none}
   .marquee-track{animation:none}
 }
+
+/* phones: hero photo behind the headline */
+@media (max-width:640px){
+  .hero{background:var(--ink);border-radius:0 0 30px 30px;padding-top:26px;padding-bottom:40px}
+  .hero .blob,.spin-badge,.float-card{display:none}
+  .hero-visual{position:absolute;inset:0;z-index:-1;max-width:none;width:auto;margin:0}
+  .hero-visual .arch{position:absolute;inset:0;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;background:var(--ink)}
+  .hero-visual .arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,40,22,.66) 0%,rgba(7,40,22,.80) 45%,rgba(7,40,22,.92) 100%)}
+  .hero-visual .arch img{height:100%;object-position:center}
+  .hero h1{color:#fff}
+  .hero .estimate{background:#fff;backdrop-filter:none}
+  .hero .lead{color:#E3F3E8}
+  .hero .crumbs,.hero .crumbs li{color:#CFE8D6}
+  .hero .crumbs a{color:#fff}
+  .hero .crumbs li+li::before{color:#8FB59D}
+  .hero .mini-trust{color:#E7F6EA}
+  .hero .mini-trust svg{color:var(--lime)}
+}
