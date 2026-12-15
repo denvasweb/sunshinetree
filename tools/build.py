@@ -256,7 +256,6 @@ def header(rel, active):
     return f"""<body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="progress" aria-hidden="true"></div>
-<div class="demo-bar"><b>Demo website.</b> Sunshine Tree &amp; Stump is a fictional company, built by Denvasweb to showcase web design.</div>
 <header class="site-header">
 <div class="container nav">
 <a class="brand" href="{home}" aria-label="Sunshine Tree &amp; Stump home">{logo()}<span>Sunshine Tree &amp; Stump<small>Miami, Florida</small></span></a>
