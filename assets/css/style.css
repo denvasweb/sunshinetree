@@ -4,7 +4,7 @@
   --green:#14833B;--green-d:#0B5E29;--mint:#E7F6EA;--lime:#CBF36B;
   --sun:#FFB627;--sun-d:#F59E0B;--sky:#E4F5FA;--line:#DCE9DF;--card:#fff;
   --r:24px;--shadow:0 14px 34px -14px rgba(14,42,28,.28);
-  --font-h:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-h:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;
   --font-b:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   --ease:cubic-bezier(.2,.8,.2,1);
 }
@@ -14,10 +14,10 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:17px;line-height:1.65;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:var(--green-d)}
-h1,h2,h3,h4{font-family:var(--font-h);line-height:1.08;letter-spacing:-.02em;margin:0 0 .5em;color:var(--ink)}
-h1{font-size:clamp(2.3rem,4.7vw,3.8rem);font-weight:800}
-h2{font-size:clamp(1.9rem,3.8vw,3rem);font-weight:800}
-h3{font-size:1.3rem;font-weight:700}
+h1,h2,h3,h4{font-family:var(--font-h);line-height:1.08;letter-spacing:-.025em;margin:0 0 .5em;color:var(--ink)}
+h1{font-size:clamp(2.4rem,4.9vw,4rem);font-weight:700}
+h2{font-size:clamp(1.9rem,3.8vw,3rem);font-weight:700}
+h3{font-size:1.3rem;font-weight:600}
 p{margin:0 0 1em}
 .container{width:min(1200px,100% - 2*clamp(20px,4vw,40px));margin-inline:auto}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:200}
