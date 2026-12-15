@@ -323,6 +323,7 @@ section{position:relative}
   .hero-visual .arch img{height:100%;object-position:center}
   .hero h1{color:#fff}
   .hero .estimate{background:#fff;backdrop-filter:none}
+  .hero h1 .hl{background:var(--lime);color:var(--ink);border-radius:10px;padding:0 .16em}
   .hero .lead{color:#E3F3E8}
   .hero .crumbs,.hero .crumbs li{color:#CFE8D6}
   .hero .crumbs a{color:#fff}
