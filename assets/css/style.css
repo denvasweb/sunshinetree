@@ -125,6 +125,14 @@ p{margin:0 0 1em}
 .spin-badge .core{width:50px;height:50px;color:var(--ink)}
 @keyframes spin{to{transform:rotate(360deg)}}
 
+/* attention wiggle on the estimate form button only */
+.estimate .btn-sun{animation:wiggle 5s ease-in-out 2.6s infinite}
+.estimate .btn-sun svg{animation:nudge 5s ease-in-out 2.6s infinite}
+.estimate:focus-within .btn-sun,.estimate .btn-sun:hover,.estimate .btn-sun:hover svg,.estimate:focus-within .btn-sun svg{animation:none}
+@keyframes wiggle{0%,12%,100%{transform:translateX(0)}2%{transform:translateX(-7px)}4%{transform:translateX(7px)}6%{transform:translateX(-5px)}8%{transform:translateX(4px)}10%{transform:translateX(-2px)}}
+@keyframes nudge{0%,14%,100%{transform:translateX(0)}6%{transform:translateX(4px)}}
+@media (prefers-reduced-motion:reduce){.estimate .btn-sun,.estimate .btn-sun svg{animation:none}}
+
 /* sections */
 section{position:relative}
 .sec{padding:clamp(64px,9vw,116px) 0}
